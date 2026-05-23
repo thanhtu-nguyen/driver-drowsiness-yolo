@@ -1,8 +1,5 @@
 # ◈ DrowsGuard — Driver Drowsiness Detection System
 
-<p align="center">
-  <img src="runs/detect/drowsiness_yolo/results.png" alt="Training Results" width="700"/>
-</p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/YOLOv8-Ultralytics-blue?style=flat-square" />
