@@ -1,0 +1,12 @@
+# Update these paths after downloading/exporting a YOLO dataset.
+# Roboflow YOLOv8 export usually creates this file automatically.
+path: ../datasets/driver_drowsiness
+train: images/train
+val: images/valid
+test: images/test
+
+names:
+  0: closed_eye
+  1: open_eye
+  2: yawn
+  3: normal

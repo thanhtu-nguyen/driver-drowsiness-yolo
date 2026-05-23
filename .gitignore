@@ -1,0 +1,65 @@
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDEs and Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Project Specific (YOLO, Datasets, Logs)
+dataset/
+datasets/
+logs/
+*.log
+
+# Ignore all YOLO training runs and model files to save space on GitHub
+runs/
+*.pt
+*.onnx
+
+# GIỮ LẠI (Do NOT ignore) file weights tốt nhất để nhà tuyển dụng có thể test ngay
+!runs/detect/drowsiness_yolo/weights/best.pt
